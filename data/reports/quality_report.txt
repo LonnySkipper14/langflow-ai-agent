@@ -1,0 +1,73 @@
+============================================================
+LAPORAN KUALITAS DATA — Indonesian Tourism Dataset
+============================================================
+
+Total data mentah       : 277
+Total data setelah proses: 146
+Baris yang dihapus       : 131
+Data valid               : 146
+Data tidak valid         : 0
+Duplikasi destinasi      : 0
+
+--- MISSING VALUES (data processed) ---
+  id                             0
+  destination                    0
+  province                       0
+  type                           0
+  description                    0
+  best_time                      0
+  ticket_range                   0
+  popularity                     0
+  category                       0
+  ticket_price_min               2
+  ticket_price_max               2
+
+--- DISTRIBUSI PER PROVINSI ---
+  Bali                                     14
+  DI Yogyakarta                            11
+  Jawa Timur                               11
+  Jawa Tengah                              9
+  Jawa Barat                               8
+  Nusa Tenggara Timur                      6
+  Sumatera Utara                           6
+  DKI Jakarta                              6
+  Aceh                                     6
+  Sumatera Barat                           6
+  Nusa Tenggara Barat                      5
+  Sulawesi Selatan                         5
+  Sumatera Selatan                         4
+  Sulawesi Utara                           4
+  Kalimantan Timur                         3
+  Kepulauan Riau                           3
+  Sulawesi Tengah                          3
+  Banten                                   3
+  Lampung                                  3
+  Kepulauan Bangka Belitung                3
+  Bengkulu                                 3
+  Kalimantan Selatan                       3
+  Riau                                     2
+  Gorontalo                                2
+  Kalimantan Barat                         2
+  Maluku                                   2
+  Sulawesi Tenggara                        2
+  Jambi                                    2
+  Maluku Utara                             1
+  Papua Selatan                            1
+  Sulawesi Barat                           1
+  Kalimantan Tengah                        1
+  Papua Barat Daya                         1
+  Papua                                    1
+  Kalimantan Utara                         1
+  Papua Barat                              1
+  Papua Pegunungan                         1
+
+--- DISTRIBUSI PER KATEGORI ---
+  alam                                     34
+  sejarah                                  27
+  pantai                                   27
+  budaya                                   19
+  bahari                                   19
+  gunung                                   12
+  kuliner                                  8
+
+============================================================

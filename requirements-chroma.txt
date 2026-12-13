@@ -1,0 +1,14 @@
+# Requirements tambahan untuk Chroma vector store
+#
+# PERHATIAN: chromadb membutuhkan Microsoft C++ Build Tools untuk kompilasi.
+# Install terlebih dahulu dari:
+#   https://visualstudio.microsoft.com/visual-cpp-build-tools/
+# Pilih workload: "Desktop development with C++"
+#
+# Setelah Build Tools terinstal, jalankan:
+#   pip install -r requirements-chroma.txt
+#
+# Kemudian set di .env:
+#   VECTOR_STORE=chroma
+
+chromadb==0.5.23

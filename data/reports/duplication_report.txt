@@ -1,0 +1,275 @@
+============================================================
+LAPORAN DUPLIKASI — Indonesian Tourism Dataset
+============================================================
+
+Duplikasi berdasarkan ID           : 131
+Duplikasi berdasarkan nama destinasi: 131
+Duplikasi baris penuh              : 131
+
+ID yang duplikat:
+  - 33
+  - 93
+  - 62
+  - 43
+  - 87
+  - 127
+  - 146
+  - 53
+  - 2
+  - 89
+  - 132
+  - 64
+  - 103
+  - 77
+  - 136
+  - 138
+  - 40
+  - 113
+  - 61
+  - 123
+  - 88
+  - 17
+  - 95
+  - 82
+  - 65
+  - 68
+  - 42
+  - 118
+  - 134
+  - 37
+  - 110
+  - 5
+  - 18
+  - 26
+  - 128
+  - 3
+  - 120
+  - 4
+  - 117
+  - 50
+  - 54
+  - 67
+  - 111
+  - 15
+  - 79
+  - 105
+  - 41
+  - 66
+  - 72
+  - 92
+  - 133
+  - 126
+  - 32
+  - 99
+  - 22
+  - 10
+  - 35
+  - 140
+  - 106
+  - 48
+  - 119
+  - 91
+  - 100
+  - 115
+  - 97
+  - 107
+  - 86
+  - 96
+  - 101
+  - 30
+  - 85
+  - 102
+  - 137
+  - 25
+  - 74
+  - 47
+  - 80
+  - 81
+  - 38
+  - 144
+  - 11
+  - 129
+  - 16
+  - 69
+  - 59
+  - 94
+  - 6
+  - 34
+  - 78
+  - 45
+  - 46
+  - 13
+  - 49
+  - 12
+  - 14
+  - 116
+  - 121
+  - 28
+  - 20
+  - 125
+  - 44
+  - 55
+  - 90
+  - 21
+  - 124
+  - 98
+  - 1
+  - 112
+  - 104
+  - 141
+  - 76
+  - 142
+  - 57
+  - 108
+  - 51
+  - 145
+  - 130
+  - 60
+  - 56
+  - 24
+  - 8
+  - 9
+  - 109
+  - 23
+  - 27
+  - 36
+  - 58
+  - 63
+  - 71
+  - 7
+  - 29
+
+Nama destinasi yang duplikat:
+  - Pantai Pahawang
+  - Pura Ulun Danu Beratan
+  - Candi Gedong Songo
+  - Taman Margasatwa Ragunan
+  - Pantai Kuta
+  - Pantai Olele
+  - Taman Nasional Wasur
+  - Pantai Tanjung Lesung
+  - Pulau Weh (Sabang)
+  - Pura Tanah Lot
+  - Tana Toraja (Lemo & Kete Kesu)
+  - Candi Sukuh
+  - Pantai Pink Lombok
+  - Kawah Ijen
+  - Benteng Rotterdam
+  - Air Terjun Moramo
+  - Kota Tua Jakarta
+  - Vihara Tri Dharma Bumi Raya
+  - Kepulauan Karimunjawa
+  - Danau Linow
+  - Nusa Penida
+  - Lembah Harau
+  - Tegallalang Rice Terrace
+  - Air Terjun Madakaripura
+  - Situs Manusia Purba Sangiran
+  - Taman Sari Yogyakarta
+  - Kepulauan Seribu
+  - Kepulauan Derawan
+  - Air Terjun Bantimurung
+  - Danau Kaolin Belitung
+  - Kampung Adat Bena
+  - Pulau Rubiah
+  - Kepulauan Mentawai
+  - Jembatan Ampera
+  - Taman Nasional Lore Lindu
+  - Pantai Lampuuk
+  - Desa Budaya Pampang
+  - Danau Laut Tawar
+  - Desa Loksado
+  - Candi Cangkuang
+  - Taman Nasional Ujung Kulon
+  - Pantai Parangtritis
+  - Pantai Nemberala (Rote)
+  - Danau Maninjau
+  - Pulau Sempu (Segara Anakan)
+  - Air Terjun Sendang Gile
+  - Taman Mini Indonesia Indah
+  - Keraton Yogyakarta
+  - Jalan Malioboro
+  - Pantai Pandawa
+  - Pantai Losari
+  - Pulau Saronde
+  - Danau Dendam Tak Sudah
+  - Pura Luhur Uluwatu
+  - Pantai Lagoi (Bintan)
+  - Bukit Lawang
+  - Gunung Anak Krakatau
+  - Pulau Banda Neira
+  - Taman Nasional Komodo
+  - Gunung Papandayan
+  - Danau Labuan Cermin
+  - Pura Besakih
+  - Pasar Seni Ubud
+  - Pasar Terapung Lok Baintan
+  - Gunung Batur
+  - Pulau Padar
+  - House of Sampoerna
+  - Pulau Menjangan
+  - Gili Trawangan
+  - Benteng Marlborough
+  - Gili Labak
+  - Gunung Rinjani
+  - Taman Nasional Wakatobi
+  - Gunung Kerinci
+  - Benteng Vredeburg
+  - Pantai Pangandaran
+  - Taman Nasional Baluran
+  - Candi Penataran
+  - Pantai Parai Tenggiri
+  - Danau Sentani
+  - Pulau Samosir
+  - Kepulauan Togean
+  - Pantai Air Manis
+  - Kaliurang
+  - Curug Sewu
+  - Garuda Wisnu Kencana
+  - Pantai Iboih
+  - Taman Nasional Way Kambas
+  - Pantai Pulau Merah
+  - Kawah Putih Ciwidey
+  - Gunung Tangkuban Parahu
+  - Ngarai Sianok
+  - Green Canyon (Cukang Taneuh)
+  - Gunung Sibayak
+  - Jam Gadang
+  - Masjid Sultan Suriansyah
+  - Pantai Amal Tarakan
+  - Pulau Kemaro
+  - Candi Muara Takus
+  - Pulau Lembeh
+  - Kawasan Kuliner Pecenongan
+  - Pantai Anyer
+  - Ubud (Monkey Forest & Pasar Seni)
+  - Pantai Trikora
+  - Bukit Kasih Kanonang
+  - Pantai Sanur
+  - Masjid Raya Baiturrahman
+  - Pantai Pasir Panjang Singkawang
+  - Desa Sade
+  - Pantai Natsepa
+  - Gunung Bromo
+  - Taman Nasional Teluk Cenderawasih
+  - Candi Prambanan
+  - Danau Kelimutu
+  - Gunung Gede Pangrango
+  - Lembah Baliem
+  - Pantai Talise Palu
+  - Dataran Tinggi Dieng
+  - Candi Borobudur
+  - Candi Muaro Jambi
+  - Istana Maimun
+  - Air Terjun Sipiso-piso
+  - Desa Wae Rebo
+  - Pulau Penyengat
+  - Danau Ranau
+  - Pantai Tanjung Tinggi
+  - Lawang Sewu
+  - Kota Lama Semarang
+  - Lava Tour Gunung Merapi
+  - Danau Toba
+  - Pasar 16 Ilir Palembang
+
+============================================================

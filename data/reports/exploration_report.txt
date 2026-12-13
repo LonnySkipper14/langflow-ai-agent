@@ -1,0 +1,115 @@
+============================================================
+LAPORAN EKSPLORASI DATASET — Indonesian Tourism
+============================================================
+
+Total baris    : 277
+Total kolom    : 8
+Baris duplikat : 131
+Destinasi duplikat (berdasarkan nama): 131
+
+--- KOLOM & TIPE DATA ---
+  id                        int64
+  destination               object
+  province                  object
+  type                      object
+  description               object
+  best_time                 object
+  ticket_range              object
+  popularity                object
+
+--- MISSING VALUES ---
+  id                        0 (0.0%)
+  destination               0 (0.0%)
+  province                  0 (0.0%)
+  type                      0 (0.0%)
+  description               0 (0.0%)
+  best_time                 0 (0.0%)
+  ticket_range              0 (0.0%)
+  popularity                0 (0.0%)
+
+--- UNIQUE VALUES PER KOLOM ---
+  id                        146
+  destination               146
+  province                  37
+  type                      7
+  description               146
+  best_time                 28
+  ticket_range              39
+  popularity                3
+
+--- DISTRIBUSI: PROVINCE ---
+  Bali                                     28
+  Jawa Timur                               20
+  DI Yogyakarta                            19
+  Jawa Tengah                              18
+  Jawa Barat                               15
+  Nusa Tenggara Timur                      12
+  Sumatera Utara                           12
+  Aceh                                     12
+  Sumatera Barat                           12
+  DKI Jakarta                              11
+  Nusa Tenggara Barat                      10
+  Sulawesi Selatan                         9
+  Sumatera Selatan                         8
+  Sulawesi Utara                           7
+  Kalimantan Timur                         6
+  Kepulauan Riau                           6
+  Sulawesi Tengah                          6
+  Banten                                   6
+  Kalimantan Selatan                       6
+  Kepulauan Bangka Belitung                6
+  Lampung                                  6
+  Bengkulu                                 5
+  Sulawesi Tenggara                        4
+  Gorontalo                                4
+  Kalimantan Barat                         4
+  Maluku                                   4
+  Jambi                                    4
+  Riau                                     3
+  Papua                                    2
+  Papua Pegunungan                         2
+  Kalimantan Utara                         2
+  Papua Barat                              2
+  Papua Selatan                            2
+  Maluku Utara                             1
+  Kalimantan Tengah                        1
+  Papua Barat Daya                         1
+  Sulawesi Barat                           1
+
+--- DISTRIBUSI: TYPE ---
+  alam                                     66
+  sejarah                                  51
+  pantai                                   51
+  budaya                                   37
+  bahari                                   35
+  gunung                                   23
+  kuliner                                  14
+
+--- DISTRIBUSI: POPULARITY ---
+  populer                                  136
+  sangat_populer                           75
+  tersembunyi                              66
+
+--- SAMPLE TICKET_RANGE (20 pertama, unik) ---
+  Rp10.000
+  Rp15.000
+  Rp25.000
+  Gratis
+  Rp150.000-Rp250.000 (termasuk sewa perahu)
+  Rp50.000 (tiket konservasi)
+  Rp50.000
+  Rp1.000.000 (tiket konservasi + retribusi)
+  Rp20.000
+  Rp10.000-Rp25.000
+  Rp30.000-Rp50.000
+  Rp4.000
+  Rp10.000-Rp15.000 (retribusi)
+  Rp60.000-Rp75.000
+  Rp10.000-Rp50.000
+  Rp100.000-Rp150.000
+  Gratis (retribusi sebagian spot)
+  Rp15.000 (retribusi)
+  Gratis (retribusi Rp10.000)
+  Rp15.000-Rp25.000
+
+============================================================
